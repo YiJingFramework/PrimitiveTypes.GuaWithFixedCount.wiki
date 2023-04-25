@@ -7,8 +7,11 @@ All the codes could be found in the solution directory `UseCases`.
 ## `using`s
 
 ```csharp
+using System.Diagnostics;
+using System.Text.Json;
 using YiJingFramework.PrimitiveTypes;
 using YiJingFramework.PrimitiveTypes.GuaWithFixedCount;
+using YiJingFramework.PrimitiveTypes.GuaWithFixedCount.Extensions;
 ```
 
 ## all types
