@@ -8,7 +8,7 @@ Welcome to the `YiJingFramework.PrimitiveTypes.GuaWithFixedCount` wiki!
 
 ---
 
-`YiJingFramework.PrimitiveTypes.GuaWithFixedCount` is one of the packages of [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki). This package provides some types that represent the Guas with fixed count of lines, so that the related erros could be found at compile time.
+`YiJingFramework.PrimitiveTypes.GuaWithFixedCount` is one of the packages of [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki). This package provides some types that represent the Guas with fixed count of Yao-s, so that the related erros could be found at compile time.
 
 Contents of the Wiki are listed in the sidebar.
 

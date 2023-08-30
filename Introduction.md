@@ -1,6 +1,6 @@
 # 简介
 
-此包提供了一系列类型，可以表示具有固定爻数的卦，便于在编译期及时发现爻数错误。此包使用了源代码生成器技术，使用相同的模板生成了 `GuaEmpty` 、 `GuaWith1Line` 、 `GuaWith2Lines` 、 `GuaTrigram` 、 `GuaWith4Lines` 、 `GuaWith5Lines` 、 `GuaHexagram` 、 `GuaWith7Lines` 、 `GuaWith8Lines` 和 `GuaWith9Lines` 十种类型，因此它们的表现会是完全相同的。
+此包提供了一系列类型，可以表示具有固定爻数的卦，便于在编译期及时发现爻数错误。此包使用了源代码生成器技术，使用相同的模板生成了 `GuaEmpty` 、 `GuaWith1Yao` 、 `GuaWith2Yaos` 、 `GuaTrigram` 、 `GuaWith4Yaos` 、 `GuaWith5Yaos` 、 `GuaHexagram` 、 `GuaWith7Yaos` 、 `GuaWith8Yaos` 和 `GuaWith9Yaos` 十种类型，因此它们的表现会是完全相同的。
 
 它们提供了与 `Gua` （在 [YiJingFramework.PrimitiveTypes](https://github.com/YiJingFramework/PrimitiveTypes/wiki) 中）非常类似的功能，只是额外在创建时进行了爻数检查。在它们的内部就是保存了一个 `Gua` ，几乎所有行为都是调用它来实现的。可以通过 `AsGua` 和 `AsFixed` 方法将具有固定爻数的卦和 `Gua` 相互转换：
 
